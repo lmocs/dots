@@ -12,7 +12,7 @@ vim.opt.splitbelow = true
 -- Minimal number of screen lines to keep above and below the cursor.
 vim.opt.scrolloff = 10
 
--- Show which line your cursor is on
+-- Show which line the cursor is on
 vim.opt.cursorline = true
 vim.opt.cursorlineopt = "number"
 
